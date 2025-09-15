@@ -1,0 +1,153 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("/assets/background.jpg");
+    background-size: 200px;
+    font-family: "DM+Sans:ital", sans-serif;
+    color: white;
+}
+
+header {
+  background-color: #55A38B;
+    color: white;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 3rem;
+}
+
+nav ul {
+    list-style: none;
+   display: flex;
+   gap: 15px;
+   margin: 0;
+    padding :0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+  color: #007863;
+}
+
+.sinopse {
+  border: 2px solid black;
+  margin: 2rem;
+    display: flex;
+    flex-direction: column;
+    background-color: #55A38B;
+    box-shadow: 4px 4px rgba(0,0,0,0.1);;
+    border-radius: 8px;
+}
+
+#video {
+  border: 2px solid white;
+  border-radius: 4px;
+  width: 1000px;
+  height: 500px;
+}
+
+section {
+  padding: 1rem;
+  align-items: center;
+}
+
+.elenco {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background-color: #55A38B;
+  border-radius: 8px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.imgcard {
+  width: auto;
+  height: 150px;
+  border-radius: 8px;
+  border: 2px solid white;
+}
+
+.curiosidade {
+  margin-left: 8rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap:15px;
+  background-color: #55A38B;
+  border-radius: 8px;
+  padding: 20px;
+  width: 1200px;
+  box-shadow: 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.curiosidade img {
+  height: 400px;
+  width: 800px;
+}
+
+.contato {
+  margin-left: 8rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap:15px;
+  background-color: #55A38B;
+  border-radius: 8px;
+  padding: 20px;
+  width: 1200px;
+  box-shadow: 4px 10px rgba(0,0,0,0.1);
+}
+
+#opiniao {
+  outline: none;
+  border: 2px solid white;
+}
+
+#enviar {
+  height: 20px;
+  width: 50px;
+  transition: 0.3s ease;
+  background-color: aliceblue;
+}
+
+#enviar:hover {
+  transform: scale(1.15);
+  background-color: #55A38B;
+}
+
+footer {
+  padding: 2rem;
+  background-color: #55A38B;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
